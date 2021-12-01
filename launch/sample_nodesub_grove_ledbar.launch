@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="sample_node_grove_ledbar" name="sample_nodesub_grove_ledbar" type="sample_nodesub_grove_ledbar.py" required="true" />
+</launch>
