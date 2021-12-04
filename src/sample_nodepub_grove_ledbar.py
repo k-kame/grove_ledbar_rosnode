@@ -5,8 +5,8 @@ from rospy.topics import Publisher
 from std_msgs.msg import Int32MultiArray
 
 if __name__ == '__main__':
-    rospy.init_node('pub_ledbar')
-    pub = rospy.Publisher('pub_ledbar', Int32MultiArray, queue_size=1)
+    rospy.init_node('msg_ledbar')
+    pub = rospy.Publisher('msg_ledbar', Int32MultiArray, queue_size=1)
 
     i = 1
     j = 1

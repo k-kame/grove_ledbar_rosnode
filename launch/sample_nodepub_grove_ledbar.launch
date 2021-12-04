@@ -1,3 +1,7 @@
 <launch>
+    <node pkg="rosserial_python" name="rosserial_python" type="serial_node.py">
+        <param name="port" value="/dev/ttyACM0"/>
+        <param name="baud" value="9600"/>
+    </node>
     <node pkg="sample_node_grove_ledbar" name="sample_nodepub_grove_ledbar" type="sample_nodepub_grove_ledbar.py" required="true" />
 </launch>
